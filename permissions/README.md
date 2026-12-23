@@ -8,3 +8,4 @@
 10-mirror_permissions: Sets the permissions of hello to match those of olleh
 11-directories_permissions: Add execute permissions to al subdirectories without changing regular files.
 12-directory_permissions: Creats my_dir with permissions 751.
+13-change_group: Changes the group owner of hello to school.
