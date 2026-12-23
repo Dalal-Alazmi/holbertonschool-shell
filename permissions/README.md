@@ -5,3 +5,4 @@
 7-everybody: Adds execute permissions to the owner, group, and other users.
 8-James_bond: Sets no permissions for owner and group, and full permissions for others.
 9-John_Doe: Sets the permissions of hello to 753
+10-mirror_permissions: Sets the permissions of hello to match those of olleh
