@@ -7,3 +7,4 @@
 9-John_Doe: Sets the permissions of hello to 753
 10-mirror_permissions: Sets the permissions of hello to match those of olleh
 11-directories_permissions: Add execute permissions to al subdirectories without changing regular files.
+12-directory_permissions: Creats my_dir with permissions 751.
