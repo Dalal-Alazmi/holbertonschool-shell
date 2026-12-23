@@ -1,3 +1,4 @@
 # permissions
 4-empty: Creates an empty file named hello.
 5-execute: Adds execute permissions to the owner of the file hello
+6-multiple_permissions: Adds execute permission to the group, and read permissions to others.
