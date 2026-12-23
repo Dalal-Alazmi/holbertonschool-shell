@@ -9,3 +9,4 @@
 11-directories_permissions: Add execute permissions to al subdirectories without changing regular files.
 12-directory_permissions: Creats my_dir with permissions 751.
 13-change_group: Changes the group owner of hello to school.
+14-change_owner_and_group: Changes the owner to vincent and group to staff for all non-hidden files and directories in the current directory.
