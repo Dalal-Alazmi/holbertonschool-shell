@@ -12,3 +12,4 @@
 14-change_owner_and_group: Changes the owner to vincent and group to staff for all non-hidden files and directories in the current directory.
 14-change_owner_and_group: Changes the owner to vincent and group to staff for all non-hidden files and directories in the current directory.
 15-symbolic_link_permissions: Changes the owner and group of the symbolic link _hello to vincent and staff.
+16-if_only: Changes the owner of hello to vincent only if the current owner is guillaume.
