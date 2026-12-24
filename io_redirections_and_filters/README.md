@@ -23,3 +23,4 @@ This directory contains shell I/O redirection and filters tasks.
 18-letteronly: Displays lines starting with a letter from /etc/ssh/sshd_config.
 19-AZ: Replaces A with Z and c with e from standard input.
 20-hiago: Removes all occurrences of c and C from standard input.
+21-reverse: Reverses the characters of each input line.
