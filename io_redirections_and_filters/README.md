@@ -17,3 +17,4 @@ This directory contains shell I/O redirection and filters tasks.
 12-newest_files: Displays the 10 newest files in the current directory, sorted from newest to oldest.
 13-unique: Prints words that appear exactly once, sorted alphabetically.
 14-findthatword: Displays lines containing "root" from /etc/passwd.
+15-countthatword: Counts the lines containing "bin" in /etc/passwd.
