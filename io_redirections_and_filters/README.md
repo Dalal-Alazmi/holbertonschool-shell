@@ -25,3 +25,4 @@ This directory contains shell I/O redirection and filters tasks.
 20-hiago: Removes all occurrences of c and C from standard input.
 21-reverse: Reverses the characters of each input line.
 22-users_and_homes: Displays usernames and home directories from /etc/passwd, sorted alphabetically.
+23-empty_casks: Displays the names of all empty files and directories, including hidden ones.
