@@ -26,3 +26,4 @@ This directory contains shell I/O redirection and filters tasks.
 21-reverse: Reverses the characters of each input line.
 22-users_and_homes: Displays usernames and home directories from /etc/passwd, sorted alphabetically.
 23-empty_casks: Displays the names of all empty files and directories, including hidden ones.
+24-gifs: Lists all regular .gif files recursively, without extensions, sorted case-insensitively.
