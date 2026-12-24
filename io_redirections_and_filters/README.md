@@ -7,3 +7,5 @@ This directory contains shell I/O redirection and filters tasks.
 5-firstlines: Displays the first 10 lines of /etc/passwd
 6-third_line: Displays the third line of iacta
 7-file: Creates a file with a special-character filename containing "Best School".
+7-file: Creates a file with a special-character filename containing "Best School".
+7-file: Creates a file with a special-character filename containing "Best School".
