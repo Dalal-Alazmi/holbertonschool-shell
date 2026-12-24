@@ -15,3 +15,4 @@ This directory contains shell I/O redirection and filters tasks.
 10-no_more_js: Deletes all regular .js files in the current directory and its subdirectories.
 11-directories: Counts directories and subdirectories, including hidden ones, excluding the current directory.
 12-newest_files: Displays the 10 newest files in the current directory, sorted from newest to oldest.
+13-unique: Prints words that appear exactly once, sorted alphabetically.
