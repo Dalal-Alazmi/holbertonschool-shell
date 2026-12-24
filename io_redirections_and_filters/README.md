@@ -20,3 +20,4 @@ This directory contains shell I/O redirection and filters tasks.
 15-countthatword: Counts the lines containing "bin" in /etc/passwd.
 16-whatsnext: Displays lines containing "root" and the following 3 lines from /etc/passwd.
 17-hidethisword: Displays lines from /etc/passwd that do not contain "bin".
+18-letteronly: Displays lines starting with a letter from /etc/ssh/sshd_config.
