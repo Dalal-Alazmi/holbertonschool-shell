@@ -5,3 +5,4 @@ This directory contains shell I/O redirection and filters tasks.
 3-twofiles: Displays the content the two files etc/passwd and etc/hosts
 4-lastlines: Display the last 10 lines of /etc/passwd
 5-firstlines: Displays the first 10 lines of /etc/passwd
+6-third_line: Displays the third line of iacta
