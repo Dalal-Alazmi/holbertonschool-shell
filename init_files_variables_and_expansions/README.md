@@ -9,3 +9,4 @@
 8-true_knowledge: prints the sum of 128 and the value of `TRUEKNOWLEDGE`.
 9-divide_and_rule`: prints the result of `POWER` divided by `DIVIDE`.
 10-love_exponent_breath`: displays `BREATH` to the power of `LOVE`.
+11-binary_to_decimal`: converts the number in `BINARY` from base 2 to base 10.
