@@ -12,3 +12,4 @@ This directory contains shell I/O redirection and filters tasks.
 7-file: creates a file with a name full of special characters, containing the text `Best School`.
 8-cwd_state: Saves the output of ls -la to ls_cwd_content, overwriting it if it exists.
 9-duplicate_last_line: Duplicates the last line of the file iacta.
+10-no_more_js: Deletes all regular .js files in the current directory and its subdirectories.
