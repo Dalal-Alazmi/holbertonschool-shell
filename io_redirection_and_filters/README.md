@@ -1,1 +1,1 @@
-0-hello_world: prints "Hello, World" followed by a new line
+This directory contains shell I/O redirection and filters tasks.
