@@ -3,3 +3,4 @@ This directory contains shell I/O redirection and filters tasks.
 1-confused_smiley: Displays a confused smiley
 2-hellofile: Displays the content of the /etc/passwed file.
 3-twofiles: Displays the content the two files etc/passwd and etc/hosts
+4-lastlines: Display the last 10 lines of /etc/passwd
