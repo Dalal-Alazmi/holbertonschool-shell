@@ -9,3 +9,4 @@ This directory contains shell I/O redirection and filters tasks.
 7-file: Creates a file with a special-character filename containing "Best School".
 7-file: Creates a file with a special-character filename containing "Best School".
 7-file: Creates a file with a special-character filename containing "Best School".
+7-file: creates a file with a name full of special characters, containing the text `Best School`.
