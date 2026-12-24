@@ -22,3 +22,4 @@ This directory contains shell I/O redirection and filters tasks.
 17-hidethisword: Displays lines from /etc/passwd that do not contain "bin".
 18-letteronly: Displays lines starting with a letter from /etc/ssh/sshd_config.
 19-AZ: Replaces A with Z and c with e from standard input.
+20-hiago: Removes all occurrences of c and C from standard input.
